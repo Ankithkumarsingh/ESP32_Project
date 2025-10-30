@@ -1,0 +1,2153 @@
+{
+  "schematics": {
+    "5938da5e9bf04bf08bdd04f383316bf7": {
+      "name": "Schematic1",
+      "sheets": [
+        {
+          "name": "P1",
+          "id": 1,
+          "uuid": "ab5fc30fc8cb4ddf929707b5eba4f655"
+        }
+      ]
+    }
+  },
+  "pcbs": {
+    "6d6026df733942e88976638a8f0d7849": "PCB2"
+  },
+  "panels": {},
+  "symbols": {
+    "e69a6330d1b949e88484120c791172c9": {
+      "source": "924a6cd8c3804a2588600ef99e894c6f|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "0Ω (0R0) ±1%",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Resistors\",\"Chip Resistor - Surface Mount\"]",
+      "title": "0402WGF0000TCE",
+      "version": "1700720464",
+      "type": 2
+    },
+    "56adeb7d93394795b596e0c6f9be7ebb": {
+      "source": "ae0cf28d2b69473db4d292ae6d5bceb9|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "1KΩ (1001) ±1%",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Resistors\",\"Chip Resistor - Surface Mount\"]",
+      "title": "0402WGF1001TCE",
+      "version": "1755154066",
+      "type": 2
+    },
+    "bb97252b41904d429626b77ab1151a58": {
+      "source": "3f35868158bc45a98b0aac34609ff970|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "10KΩ (1002) ±1%",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Resistors\",\"Chip Resistor - Surface Mount\"]",
+      "title": "0402WGF1002TCE",
+      "version": "1743097608",
+      "type": 2
+    },
+    "251b8938968e4f5f9ad050316e734233": {
+      "source": "af98119e223a41eda80c0802cdb24d62|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "22.1KΩ (2212) ±1%",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Resistors\",\"Chip Resistor - Surface Mount\"]",
+      "title": "0402WGF2212TCE",
+      "version": "1731063659",
+      "type": 2
+    },
+    "98cbaf92e2e84fcda0ac84f10e544807": {
+      "source": "e5204d486bca4ec9894995d78ba92fa3|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "47.5KΩ (4752) ±1%",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Resistors\",\"Chip Resistor - Surface Mount\"]",
+      "title": "0402WGF4752TCE",
+      "version": "1700721330",
+      "type": 2
+    },
+    "5c50b1167c8e4552a3424a817ac7bfa3": {
+      "source": "821d49a7b4fb4395aa7ad1f13c591fed|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "5.1KΩ (5101) ±1%",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Resistors\",\"Chip Resistor - Surface Mount\"]",
+      "title": "0402WGF5101TCE",
+      "version": "1700720728",
+      "type": 2
+    },
+    "f0ffe6736a0e44dc95fd95b9f69147ab": {
+      "source": "bde5b1cb6a0643609d99c8fae6f136c4|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "2KΩ (2001) ±1%",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Resistors\",\"Chip Resistor - Surface Mount\"]",
+      "title": "0603WAF2001T5E",
+      "version": "1713800104",
+      "type": 2
+    },
+    "4c10c66905744e8e9e3f32219758872a": {
+      "source": "1c82db2269464f6eaca8d3ca849faf57|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "0603",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Optoelectronics\",\"LED Indication - Discrete\"]",
+      "title": "0603White light_C2290",
+      "version": "1740969890",
+      "type": 2
+    },
+    "7ec8153a49cc4aeb8b5467add4c70bec": {
+      "source": "865a9869a48b4cc283b01dc187a267e5|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Connectors\",\"USB Connectors\"]",
+      "title": "105017-0001",
+      "version": "1700042109",
+      "type": 2
+    },
+    "e461853d8b1e4e25ad029b06ec6cfc47": {
+      "source": "ddbecb91bd5a458f815a880ecb6d1893|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Connectors\",\"Pin Headers\"]",
+      "title": "A100UP-ZD19P",
+      "version": "1742215823",
+      "type": 2
+    },
+    "d9f90980d4584977ac4a4d7cca8a8904": {
+      "source": "3a722c507edd40aaae3dfcc1cd949606|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "AMS1117-3.3",
+      "version": 1761391043946,
+      "type": 2
+    },
+    "041ff8265ef1438d951c4f198109f993": {
+      "source": "97fd9c2a239744fcb2d71b7607b6276b|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Diodes\",\"Schottky Diodes\"]",
+      "title": "BAT760-7",
+      "version": "1749810855",
+      "type": 2
+    },
+    "7f3b55903ebb4434aa9bb130cb92de27": {
+      "source": "237baac40a7d40bb9744eb44120c670b|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Capacitors\",\"Multilayer Ceramic Capacitors MLCC - SMD/SMT\"]",
+      "title": "CL05A475KP5NRNC",
+      "version": "1701239737",
+      "type": 2
+    },
+    "4b00a9b57d8e449da323bf8290dfe0b3": {
+      "source": "836d64af04f34cafabe254ac8e948e20|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "100nF (104) ±10% 16V",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Capacitors\",\"Multilayer Ceramic Capacitors MLCC - SMD/SMT\"]",
+      "title": "CL05B104KO5NNNC",
+      "version": "1723686711",
+      "type": 2
+    },
+    "f884245b67904c2ea70da435fb15f87e": {
+      "source": "90d893fa212b48e39f8eee1d0d96b55e|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Capacitors\",\"Multilayer Ceramic Capacitors MLCC - SMD/SMT\"]",
+      "title": "CL21A226MAYNNNE",
+      "version": "1732278333",
+      "type": 2
+    },
+    "5af4a1a5293c4939bed718fbb33c6e17": {
+      "source": "1c71fb2795d546d4ad2cf6ffabc1f3df|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Interface\",\"USB Converters\"]",
+      "title": "CP2102N-A01-GQFN28",
+      "version": "1736578260",
+      "type": 2
+    },
+    "1af73469f0514e30a7a57fdd2471cdab": {
+      "source": "383d752f5c9243c8a82a054d0337f883|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "Drawing-Symbol_A4",
+      "version": "1734001722",
+      "type": 20
+    },
+    "662db1ab585b4951873ff85fa2e373b4": {
+      "source": "2103c0a2f3664261a96470596a10f609|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "ESP-WROOM-32D",
+      "version": "1673124291",
+      "type": 2
+    },
+    "80b33bfddbb04ddb94fa52e11acf6d2f": {
+      "source": "8da8f3ed407c47cba7214e34e85653c3|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"IoT/Communication Modules\",\"WiFi Modules\"]",
+      "title": "ESP32-WROOM-32E(4MB)",
+      "version": "1743097634",
+      "type": 2
+    },
+    "f3a9a3f87be04c46b6e069c1b612a8c3": {
+      "source": "04e5c528fdcb4bf899859de8a8f8ca3b|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "Ground-AGND",
+      "version": "1649575325",
+      "type": 18
+    },
+    "c9ab636c8b3f4ec4b9f09d39cee23f83": {
+      "source": "1c18ed5a06f64a07bdb5b0cf525b3d9e|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "Ground-GND",
+      "version": "1649575362",
+      "type": 18
+    },
+    "75768b88abbe4cff8be5d04810b5b9b0": {
+      "source": "2271d6d316584fa5bd46067c61a0d9f1|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Circuit Protection\",\"ESD and Surge Protection (TVS/ESD)\"]",
+      "title": "LESD5D5.0CT1G",
+      "version": "1735209621",
+      "type": 2
+    },
+    "1529cd95a2894f0e97b8895463c6153e": {
+      "source": "a4f4c42cbd384d35a5d6c6cf6bffb3c6|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "Power-5V",
+      "version": "1723254129",
+      "type": 18
+    },
+    "5f3bee7104bc493d904cac184f0e78f1": {
+      "source": "b4fc5614febe4d0c966db51b22af788e|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "Power-VCC",
+      "version": "1723254107",
+      "type": 18
+    },
+    "97215aa5b7b54454b8a5fd4addbeda3c": {
+      "source": "415049059643433f8f9f8e235f813e09|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Switches\",\"Tactile Switches\"]",
+      "title": "PTS645SH50SMTR92LFS",
+      "version": "1732210542",
+      "type": 2
+    },
+    "d0b49196a9e34e97ba7742735bbc5b90": {
+      "source": "32648c1bd72f428b928ac2605cdd920b|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Connectors\",\"Pin Headers\"]",
+      "title": "PZ254V-11-03P_C2937625",
+      "version": "1741164060",
+      "type": 2
+    },
+    "bb53cdcaa3dd487eabd54fae7fbe0703": {
+      "source": "d7125ea36ccc4eb7962efcef6762a2da|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Resistors\",\"Chip Resistor - Surface Mount\"]",
+      "title": "RC0603FR-0710KL",
+      "version": "1732284311",
+      "type": 2
+    },
+    "beef1505234b40d1885146aa0b44f903": {
+      "source": "e8af78fa27414f418641154a99e2d8d0|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "Short-Symbol",
+      "version": "1649576657",
+      "type": 22
+    },
+    "c16dd90348354309a2269a300e07d07d": {
+      "source": "33216481a6de4cdebeac8fcf23eaba47|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Transistors/Thyristors\",\"Bipolar (BJT)\"]",
+      "title": "SS8050-G",
+      "version": "1740744675",
+      "type": 2
+    },
+    "17fed7db456c40a996b9857b395ee999": {
+      "source": "adbca74e6227455b88caa151b8967f02|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Switches\",\"Tactile Switches\"]",
+      "title": "TS-1002S-04526C",
+      "version": "1711511730",
+      "type": 2
+    },
+    "27ab57fbe71b4df892b9e171cf8b1660": {
+      "source": "e30d694d838e433dbe5423a6e817759e|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Connectors\",\"USB Connectors\"]",
+      "title": "TYPE-C-31-M-12",
+      "version": "1757297676",
+      "type": 2
+    },
+    "b79f99dd0ba04949b2e6b312a5d3019a": {
+      "source": "bd0375a264ff49878cf2a38f77c8f6f0|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Connectors\",\"USB Connectors\"]",
+      "title": "USB-TYPE-C-018",
+      "version": "1728454261",
+      "type": 2
+    },
+    "c376350091f1411ea2acd900eda74d85": {
+      "source": "7afff201749a4f51879d3bb1b51733df|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "USBCON8-KS002-A",
+      "version": "1744300689",
+      "type": 2
+    },
+    "b645b315ff024334b8598e5f4e70bd03": {
+      "source": "cd864be5d4254e0fbb7680debce2801e|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Connectors\",\"Pin Headers\"]",
+      "title": "ZX-PZ1.0-1-17PZZ",
+      "version": "1757250321",
+      "type": 2
+    },
+    "6b91f5015cb044299a17af53477a1514": {
+      "source": "47d3308b0b6245c19da416b8ea2af159|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Connectors\",\"Pin Headers\"]",
+      "title": "ZX-PZ1.0-1-19PWZ",
+      "version": "1731209124",
+      "type": 2
+    },
+    "6dc25b6e1b6941c083c9b759e16b8288": {
+      "source": "8badda1dadb54ec9a0c68f6da8c7c0d3|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Connectors\",\"Pin Headers\"]",
+      "title": "X6511WV-17H-C30D60",
+      "version": "1721023806",
+      "type": 2
+    }
+  },
+  "footprints": {
+    "8567d98a27474b1aab1b1da9dbf6162b": {
+      "title": "C0402",
+      "source": "6fbbb009724a4aee93b46abcd7ad26b6|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1651210464",
+      "type": 4,
+      "desc": ";0402;1812;1507;1808;-;0;C0402;C1210;01005",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"CAP-SMD\"]"
+    },
+    "355c543352f649b2b416a97a5901f83e": {
+      "title": "C0805",
+      "source": "9376364c15854e01b3fabcf032810a22|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1720420805",
+      "type": 4,
+      "desc": ";0805;1206;1808;0603;插件;WLCSP-30(2.33x2.61);-;C0805;0805_C;SMD-0805C;CAP-2P;CAP CER 6.2PF 50V NP0 0805;CAP CER 10PF 50V C0G/NP0 0805;C 0805_M;2012;CAP0805-SMD-2P;CAP0805;AN0805",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"CAP-SMD\"]"
+    },
+    "fcdabac7d9a5406a8534474224a83e62": {
+      "title": "COMM-SMD_ESP-WROOM-32D",
+      "source": "77dffeb511f844b68e7dd0e9f739bfbf|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1717739531",
+      "type": 4,
+      "desc": ";模块",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"COMM-SMD\"]"
+    },
+    "a575cb5436ff4b4788c448f15d1d6cb7": {
+      "title": "HDR-SMD_19P-P1.00-V-M-LS4.0_TYPE-A",
+      "source": "5f71731d012744cd83450000015e7952|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1737079165",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"HDR-SMD\"]"
+    },
+    "c4785058f6714604b8e5044eb68ddf64": {
+      "title": "HDR-TH_17P-P1.00-V-M_ZX-PZ1.0-1-17PZZ",
+      "source": "e2051520444a47a7bb4a8bb25bdb907a|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1759045328",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"HDR-TH\"]"
+    },
+    "dff13779bc924defb63e215887773194": {
+      "title": "HDR-TH_19P-P1.00-V-M_A100UP-ZD19P",
+      "source": "94482b43672344b6b9be2a8ddefb62db|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1742351390",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"HDR-TH\"]"
+    },
+    "414d2a591814432ba05586ebff87a250": {
+      "title": "HDR-TH_3P-P2.54-V-M",
+      "source": "bc2ff976810a48acb7d332a3f5644853|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1732936955",
+      "type": 4,
+      "desc": ";插件,P=2.54mm;直插,P=2.54mm;2.54MM间距单排插针3P/高度11mm;SIP3_2_54;HDR1X2/红色;HDR1X3/黄色;TH-3P,P=2.54mm;P=2.54mm;HDR-1X3_750X250X581P;HDR-TH_3P-P2.54;TH-3P",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"HDR-TH\"]"
+    },
+    "0e8bbb32ccef4af0a45736b96fdf30cf": {
+      "title": "KEY-SMD_4P-L6.0-W6.0-P4.50-LS9.0",
+      "source": "cbab379a44bd4455ab3cf18b65fe7205|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1652182050",
+      "type": 4,
+      "desc": ";SMD;SMD,6x6mm;SMD,6.2x6.2x4.3mm;SMD-4P,6x6mm;-;SMD,6x6x5mm;SMD,6.6x6x4.3mm;SMD-4_L6.0-W6.0-P4.5-LS9.0;SMD-4_L6.0-W6.0-P4.50-LS9.0;SMD,SW-8HB 6X6;KEY_Y;KEY_R;KEY-SMD;SMD-4P;6X6X7.5;SW-SMD_4P;SMD,6X6MM",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"KEY-SMD\"]"
+    },
+    "fdc1875e4dec44218b63199701a2ad52": {
+      "title": "LED0603-R-RD_WHITE",
+      "source": "7048d60f4da3402b8b77a16535f8a124|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1728555049",
+      "type": 4,
+      "desc": ";0603;LED_0603;LED0603;LED0603_White;LE0603-RD_WHITE;LED0603-SMD-2P",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"LED0603\"]"
+    },
+    "1c36f897d0424c7a99cadffe724e2af3": {
+      "title": "MICRO-USB-SMD_105017-0001",
+      "source": "99031d2fa4354bfb87a987a8711e61de|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1741686354",
+      "type": 4,
+      "desc": ";SMD",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"MICRO-USB-SMD\"]"
+    },
+    "86e85c1dc6c5470ebd8f38b03a537dcb": {
+      "title": "QFN-28_L5.0-W5.0-P0.50-BL-EP3.3",
+      "source": "35c7ba436e38407d9ea32681e5c2dcbc|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1654583337",
+      "type": 4,
+      "desc": ";QFN-28-EP(5x5);-;QFN-28(5x5);TQFN-28(5x5);VQFN-28;QFN-28_5x5x05P;QFN-28;TQFN-28-EP(5x5);QFN_P28_E20_W199_L199;QFN28",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"QFN-28\"]"
+    },
+    "171c92f59fa044bd84bc9b63d0d71d9d": {
+      "title": "R0402",
+      "source": "b43f879bdccf4af3bada432fe602c7c6|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1733220397",
+      "type": 4,
+      "desc": ";0402;-;0603;SMD;---;0201;TC02;R0402;LC-0402_R;0402R;RES0402;RES-SMD",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"RES-SMD\"]"
+    },
+    "b305ae591cb244fda6c2f16b6b51d366": {
+      "title": "R0603",
+      "source": "b44c1b381d26462586b8a8d9fac22ec8|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1720420739",
+      "type": 4,
+      "desc": ";0603;-;1206;1608;0201;SMD;0805;---;2.2KR;R0603;R603;603;插件;Res2;0603R;ESD0603;0603-S;0603-R;LC-0603_R;RES0603;RES0603-SMD-2P;5101%;Res0603;ROHM Semiconductor",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"RES-SMD\"]"
+    },
+    "02e97b08fcf14c6999a01b6f74187a88": {
+      "title": "SOD-323_L1.8-W1.3-LS2.5-RD",
+      "source": "44e5852d27764c769b9700e1581fea84|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1745387913",
+      "type": 4,
+      "desc": ";SOD-323;SOD-323F;-;SOD323-2;SOD-323-2;SOD323;PG-SOD323-2;SOD-323FL;SOD323F;SOD-323FH;USC(SOD-323);SOD-323(SC-76);SMD-323;SOD-323S;SMD;SOD-123;SC-76(SOD-323);SOD-323W;SOD-323_L1.8-W1.3-LS2.5-RD;SC-76/SOD-323",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"SOD-323\"]"
+    },
+    "deb215f66f7b479c858e412e611dff07": {
+      "title": "SOD-523_L1.2-W0.8-LS1.6-BI",
+      "source": "05e328433bb6479a9513674551275afa|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1697007665",
+      "type": 4,
+      "desc": ";ESC;SC-79-2;SOD-523;SOD-323;SOD-523-2;SC-79;SOD-523_L1.2-W0.8-LS1.6-BI;SOD523;SOT(5x3);SMD",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"SOD-523\"]"
+    },
+    "0a96952950164984af1575d0e5eee981": {
+      "title": "SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR",
+      "source": "3767aed10eb54212a0c4d5ce56a31803|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1652420799",
+      "type": 4,
+      "desc": ";SOT-223-3;SOT-223;SOT-223-4;TO-262-4;-;SOT-223-3L;SOT-223R-3;SOT-223-4L;SOT-3;SOT223-4_DCY4;SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR;TO-223;SOT223;SOT-223R;TO-261-4;SOT-233;SOT223-3L;SOT223-3",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"SOT-223-3\"]"
+    },
+    "34947a14c75a49e5b6b21de0d6c74591": {
+      "title": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "source": "18f92042a8ba46109ed61a02a6753de7|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1651211575",
+      "type": 4,
+      "desc": ";SOT-23-3;CPH-3;SOT-23;SOT-23(TO-236);SOT-23B-3;SOT-23A-3;SOT-3;SOT-223-3;TO-236-3,SC-59,SOT-23-3;SOT-23-3L;TO-23(TO-236);TO-236-3;SOT-323(SC-70);SOT-323-6;TO-236AB;-;SOT-223;SOT-323-3;SOT23-3;PG-SOT23-3;SUPERSOT-3;SOT-23F-3;SMD;SOT23;SOT-23-3S;SOT-23S;SOT-23N;SOT-23R;SOT-23(SOT-23-3);TO-236;SOT-23A;---;TO-236-3, SC-59, SOT-23-3;SOT-23F-3L;SOT-23L;SOT-23E;TSOT-23-3;SC-59-3;SOT-23-3A;SOT-23-3_1.3x2.9x1.90P;SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR;PG-SOT23;SOT-23-3_L2.9-W1.3-P0.95-LS2.4-BL;SOT-23-3_L2.9-W1.3;SGM2203-3_3AYN3LG_TR_SGM2203-3_;SOT-23-3_L2.9-W1.3-P1.90-LS2.4;SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BL;SOT-23-3_L2.9-W1.3-P1.90-LS2.40;SOT-23-3_L2.9-W1.3-P1.90-LS2.40-BL;SOT-23-3_L2.9-W1.6-P1.90-LS2.4;SOT_233_W;LC-SOT-23(SOT-23-3);SMT_SOT-23-3;SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR;SOT-23-3_L2.9-W1.3-P1.90-LS2.3-BL;BAT54S;SOT23A;MCP;SOT-23-3-11;SOT-23-3(TO-236-3);SOT-23(SOT-236);SOT-23R-3;SOT-523(SC-75);SST-3;SOT-23-5;UMAX-8;SC-70-3;DIP-24;SOT23-3-W1.3;SOT23-G;SuperSOT-7;SOT-23-3(TO-236);SOT-23(2.9x1.3);SOT-23-W1.3;SOT-323;TSOT23-3;SOT-23_W1.3;SOT23-3L;SOT23_L;SOT23G-3;TSOT-26;SOT-23F",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"SOT-23-3\"]"
+    },
+    "95e3613e443147f28d537d895b6503ae": {
+      "title": "SW-SMD_4P-L6.0-W6.0-P4.50-LS9.0-2",
+      "source": "8d5c077aa900470884632f599bbaa13a|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1711511675",
+      "type": 4,
+      "desc": ";SMD;SMD,6x6mm;6x6x4.3mm;SW-SMD;-",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"SW-SMD\"]"
+    },
+    "a5b554c205654572ab8fc7b9f0ec38a5": {
+      "title": "USB-A-TH_AF-SS-JB17.6",
+      "source": "611905f7ad7b4ee7b85b4ba35da37841|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1655034247",
+      "type": 4,
+      "desc": ";插件;USB-TH",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"USB-A-TH\"]"
+    },
+    "06043ebef7f748a7bb0f6015cdd7e07a": {
+      "title": "USB-C_SMD-TYPE-C-31-M-12",
+      "source": "41e476cc99c64a77839a1ca101818a35|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1728454275",
+      "type": 4,
+      "desc": ";SMD;USB-C-SMD",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"USB-C\"]"
+    },
+    "4731fecfbfff4cff887dc556102e1419": {
+      "title": "USB-C_SMD-TYPE-C-31-M-12_1",
+      "source": "45d257a27a304edd865bdb43b1945b61|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1760514776",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"USB-C-SMD\"]"
+    },
+    "51b096942fff410fb4fa04d0016ba612": {
+      "title": "WIFI-SMD_ESP32-WROOM-32E",
+      "source": "14184796395142329b8c065ad04e8ad3|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1668065299",
+      "type": 4,
+      "desc": ";SMD,18x25.5mm;-;模块;LCC-38(18x25.5)",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"WIFI-SMD\"]"
+    },
+    "61ad4fa5bec7483e91e2da3b9fd4f7d1": {
+      "title": "HDR-TH_17P-P2.54-V-M",
+      "source": "876b41c00a294c32af15b22719893c03|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1732948800",
+      "type": 4,
+      "desc": ";插件,P=2.54mm;直插,P=2.54mm",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"HDR-TH\"]"
+    }
+  },
+  "devices": {
+    "1176a41c92c14d17963bf46a5ed5bef8": {
+      "title": "0402WGF0000TCE",
+      "attributes": {
+        "LCSC Part Name": "0Ω ±1% 62.5mW 厚膜电阻",
+        "Supplier Part": "C17168",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0402WGF0000TCE",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Basic Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/0402WGF0000TCE/17853.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "e69a6330d1b949e88484120c791172c9",
+        "Designator": "R?",
+        "Footprint": "171c92f59fa044bd84bc9b63d0d71d9d",
+        "3D Model": "efdecb7dae4442949d28eecaf748420f",
+        "3D Model Title": "R0402_L1.0-W0.5-H0.4",
+        "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+        "Type": "Thick Film Resistor",
+        "Value": "0Ω",
+        "Tolerance": "±1%",
+        "Power(Watts)": "62.5mW",
+        "Voltage-Supply(Max)": "50V",
+        "Temperature Coefficient": "±800ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Name": "={Value}",
+        "Description": "Type:Thick Film Resistor Resistance:0Ω Tolerance:±1% Tolerance:±1% Power(Watts):62.5mW Voltage-Supply(Max):50V Temperature Coefficient:±800ppm/℃ Temperature Coefficient:±800ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃"
+      },
+      "description": "Type:Thick Film Resistor Resistance:0Ω Tolerance:±1% Tolerance:±1% Power(Watts):62.5mW Voltage-Supply(Max):50V Temperature Coefficient:±800ppm/℃ Temperature Coefficient:±800ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20221228/3CC06E6799A37AF90895E883A5EAF794.jpg"
+      ],
+      "source": "93d1aa49a81e42fb8301549fdbb721ca|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1661804062",
+      "custom_tags": "[\"Resistors\",\"Chip Resistor - Surface Mount\"]"
+    },
+    "b10050719c364902ac856a38f0c27b03": {
+      "title": "0402WGF1001TCE",
+      "attributes": {
+        "LCSC Part Name": "1kΩ ±1% 62.5mW 厚膜电阻",
+        "Supplier Part": "C11702",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0402WGF1001TCE",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Basic Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/0402WGF1001TCE/12256.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "56adeb7d93394795b596e0c6f9be7ebb",
+        "Designator": "R?",
+        "Footprint": "171c92f59fa044bd84bc9b63d0d71d9d",
+        "3D Model": "efdecb7dae4442949d28eecaf748420f",
+        "3D Model Title": "R0402_L1.0-W0.5-H0.4",
+        "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+        "Type": "Thick Film Resistor",
+        "Value": "1kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "62.5mW",
+        "Voltage-Supply(Max)": "50V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Name": "={Value}",
+        "Description": "Type:Thick Film Resistor Resistance:1kΩ Tolerance:±1% Tolerance:±1% Power(Watts):62.5mW Voltage-Supply(Max):50V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃"
+      },
+      "description": "Type:Thick Film Resistor Resistance:1kΩ Tolerance:±1% Tolerance:±1% Power(Watts):62.5mW Voltage-Supply(Max):50V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20221228/78C31533407C718A29D2899498F303E9.jpg"
+      ],
+      "source": "17aa4e57569d4d22adc28d945ba5559d|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1662493219",
+      "custom_tags": "[\"Resistors\",\"Chip Resistor - Surface Mount\"]"
+    },
+    "b6871802c7744541ba74da6b1e35206f": {
+      "title": "0402WGF1002TCE",
+      "attributes": {
+        "LCSC Part Name": "10kΩ ±1% 62.5mW 厚膜电阻",
+        "Supplier Part": "C25744",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0402WGF1002TCE",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Basic Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/0402WGF1002TCE/26487.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "bb97252b41904d429626b77ab1151a58",
+        "Designator": "R?",
+        "Footprint": "171c92f59fa044bd84bc9b63d0d71d9d",
+        "3D Model": "efdecb7dae4442949d28eecaf748420f",
+        "3D Model Title": "R0402_L1.0-W0.5-H0.4",
+        "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+        "Type": "Thick Film Resistor",
+        "Value": "10kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "62.5mW",
+        "Voltage-Supply(Max)": "50V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Name": "={Value}",
+        "Description": "Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):62.5mW Voltage-Supply(Max):50V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃"
+      },
+      "description": "Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):62.5mW Voltage-Supply(Max):50V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20221229/F655EE93B7344E02729BBCC311F0C0BD.jpg"
+      ],
+      "source": "ffb8c4ed7d7244bc918e37313d4ca373|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1664481300",
+      "custom_tags": "[\"Resistors\",\"Chip Resistor - Surface Mount\"]"
+    },
+    "891f129bb71d4f1c86dcad426f7fea42": {
+      "title": "0402WGF2212TCE",
+      "attributes": {
+        "LCSC Part Name": "22.1kΩ ±1% 62.5mW 厚膜电阻",
+        "Supplier Part": "C43473",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0402WGF2212TCE",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/0402WGF2212TCE/44464.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "251b8938968e4f5f9ad050316e734233",
+        "Designator": "R?",
+        "Footprint": "171c92f59fa044bd84bc9b63d0d71d9d",
+        "3D Model": "efdecb7dae4442949d28eecaf748420f",
+        "3D Model Title": "R0402_L1.0-W0.5-H0.4",
+        "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+        "Type": "Thick Film Resistor",
+        "Value": "22.1kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "62.5mW",
+        "Voltage-Supply(Max)": "50V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Name": "={Value}",
+        "Description": "Type:Thick Film Resistor Resistance:22.1kΩ Tolerance:±1% Tolerance:±1% Power(Watts):62.5mW Voltage-Supply(Max):50V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃"
+      },
+      "description": "Type:Thick Film Resistor Resistance:22.1kΩ Tolerance:±1% Tolerance:±1% Power(Watts):62.5mW Voltage-Supply(Max):50V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20221229/F48C290E09A35CE2429C8A36102E6312.jpg"
+      ],
+      "source": "6d50677f2e9547a3ae418e0a89205e9e|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1662234031",
+      "custom_tags": "[\"Resistors\",\"Chip Resistor - Surface Mount\"]"
+    },
+    "bfe511991db14dfc8e069f689abf7bc1": {
+      "title": "0402WGF4752TCE",
+      "attributes": {
+        "LCSC Part Name": "47.5kΩ ±1% 62.5mW 厚膜电阻",
+        "Supplier Part": "C25896",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0402WGF4752TCE",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/0402WGF4752TCE/26639.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "98cbaf92e2e84fcda0ac84f10e544807",
+        "Designator": "R?",
+        "Footprint": "171c92f59fa044bd84bc9b63d0d71d9d",
+        "3D Model": "efdecb7dae4442949d28eecaf748420f",
+        "3D Model Title": "R0402_L1.0-W0.5-H0.4",
+        "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+        "Type": "Thick Film Resistor",
+        "Value": "47.5kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "62.5mW",
+        "Voltage-Supply(Max)": "50V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Name": "={Value}",
+        "Description": "Type:Thick Film Resistor Resistance:47.5kΩ Tolerance:±1% Tolerance:±1% Power(Watts):62.5mW Voltage-Supply(Max):50V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃"
+      },
+      "description": "Type:Thick Film Resistor Resistance:47.5kΩ Tolerance:±1% Tolerance:±1% Power(Watts):62.5mW Voltage-Supply(Max):50V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20221229/A994844116FF3E8CDC67C8CF954421E2.jpg"
+      ],
+      "source": "5c4d31077c8c472b8180a31dbd5b3ca6|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1662752430",
+      "custom_tags": "[\"Resistors\",\"Chip Resistor - Surface Mount\"]"
+    },
+    "a43009de9a144a1487a9345a2faefbe9": {
+      "title": "0402WGF5101TCE",
+      "attributes": {
+        "LCSC Part Name": "5.1kΩ ±1% 62.5mW 厚膜电阻",
+        "Supplier Part": "C25905",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0402WGF5101TCE",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "",
+        "Datasheet": "https://item.szlcsc.com/datasheet/0402WGF5101TCE/26648.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "5c50b1167c8e4552a3424a817ac7bfa3",
+        "Designator": "R?",
+        "Footprint": "171c92f59fa044bd84bc9b63d0d71d9d",
+        "3D Model": "efdecb7dae4442949d28eecaf748420f",
+        "3D Model Title": "R0402_L1.0-W0.5-H0.4",
+        "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+        "Type": "Thick Film Resistor",
+        "Value": "5.1kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "62.5mW",
+        "Voltage-Supply(Max)": "50V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Name": "={Value}",
+        "Description": "Type:Thick Film Resistor Resistance:5.1kΩ Tolerance:±1% Tolerance:±1% Power(Watts):62.5mW Voltage-Supply(Max):50V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃"
+      },
+      "description": "Type:Thick Film Resistor Resistance:5.1kΩ Tolerance:±1% Tolerance:±1% Power(Watts):62.5mW Voltage-Supply(Max):50V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20221229/CCA7F6785DB14E2BB220B4AC56AF78F8.jpg"
+      ],
+      "source": "3614094eae9e47dbbbde1f877b2c30ef|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1665086418",
+      "custom_tags": "[\"Resistors\",\"Chip Resistor - Surface Mount\"]"
+    },
+    "2e4ef59426c5457a912c9fe50df3e0c3": {
+      "title": "0603WAF2001T5E",
+      "attributes": {
+        "LCSC Part Name": "2kΩ ±1% 100mW 厚膜电阻",
+        "Supplier Part": "C22975",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF2001T5E",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Basic Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF2001T5E/23702.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "f0ffe6736a0e44dc95fd95b9f69147ab",
+        "Designator": "R?",
+        "Footprint": "b305ae591cb244fda6c2f16b6b51d366",
+        "3D Model": "112863783b5b41f1b5254f87eedc7932",
+        "3D Model Title": "R0603",
+        "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+        "Type": "Thick Film Resistor",
+        "Value": "2kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "100mW",
+        "Voltage-Supply(Max)": "75V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Name": "={Value}",
+        "Description": "Type:Thick Film Resistor Resistance:2kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃"
+      },
+      "description": "Type:Thick Film Resistor Resistance:2kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20221228/46E2DF9014F31BE84F295140F703EDFF.jpg"
+      ],
+      "source": "cbaf2f71984b4a3d8fffcc3a6c60d311|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1664568347",
+      "custom_tags": "[\"Resistors\",\"Chip Resistor - Surface Mount\"]"
+    },
+    "4a52a9485ae44f24aec8627877aca87a": {
+      "title": "1050170001",
+      "attributes": {
+        "LCSC Part Name": "Micro-B 母 卧贴",
+        "Supplier Part": "C136000",
+        "Manufacturer": "MOLEX",
+        "Manufacturer Part": "1050170001",
+        "Supplier Footprint": "SMD",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/105/105017/1050171001_sd.pdf?inline",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "7ec8153a49cc4aeb8b5467add4c70bec",
+        "Designator": "USB?",
+        "Footprint": "1c36f897d0424c7a99cadffe724e2af3",
+        "3D Model": "3d69e3e0a92440bbb42270ad2dc8578e",
+        "3D Model Title": "MICRO-USB-SMD_105017-0001",
+        "3D Model Transform": "322.834,212.60194,0,0,0,0,0,-45.905,-25.591",
+        "Connector Type": "Micro-B",
+        "Protocol Standard": "USB 2.0",
+        "Gender": "Female",
+        "Mounting Type": "Surface Mount, Right Angle",
+        "Number of Contacts": "5P",
+        "Number of Ports": "1",
+        "Current Rating-Power": "-",
+        "Voltage Rating": "30V",
+        "Connect-Disconnect Life": "10,000 Cycles",
+        "Detection color": "Black",
+        "Operating Temperature": "-30℃~+85℃",
+        "Name": "={Manufacturer Part}",
+        "Description": "Connector Type:Micro-B Protocol Standard:USB 2.0 Gender:Female Mounting Type:Surface Mount, Right Angle Number of Contacts:5P Number of Ports:1 Current Rating-Power:- Voltage Rating:30V Connect-Disconnect Life:10,000 Cycles Detection color:Black Operating"
+      },
+      "description": "Connector Type:Micro-B Protocol Standard:USB 2.0 Gender:Female Mounting Type:Surface Mount, Right Angle Number of Contacts:5P Number of Ports:1 Current Rating-Power:- Voltage Rating:30V Connect-Disconnect Life:10,000 Cycles Detection color:Black Operating",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230110/550BCCF39D99D25E6B7BB63809CC2001.jpg"
+      ],
+      "source": "bacb709ce1ee4b35a38cf1d60ae9917f|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1663702830",
+      "custom_tags": "[\"Connectors\",\"USB Connectors\"]"
+    },
+    "1f9d15c3cf304aef8065bcdc939a6dc0": {
+      "title": "A100UP-ZD19P",
+      "attributes": {
+        "LCSC Part Name": "1x19P 间距:1mm 方针 直插",
+        "Supplier Part": "C32713062",
+        "Manufacturer": "BXCONN(宝讯)",
+        "Manufacturer Part": "A100UP-ZD19P",
+        "Supplier Footprint": "插件,P=1mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/A100UP-ZD19P/34443973.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "e461853d8b1e4e25ad029b06ec6cfc47",
+        "Designator": "H?",
+        "Footprint": "dff13779bc924defb63e215887773194",
+        "3D Model": "38203e67a0a94320958091a57f1ae178",
+        "3D Model Title": "HDR-TH_19P-P1.00-V-M_A100UP-ZD19P",
+        "3D Model Transform": "748.424,59.055,0,0,0,0,0,0,-78.74",
+        "Pin Structure": "1x19P",
+        "Pitch": "1mm",
+        "Row Spacing": "-",
+        "Circluar Pins/Square Pins": "Pin Header",
+        "Mounting Type": "Through Hole",
+        "Number of Rows": "1",
+        "Number of Pins": "19P",
+        "Current Rating": "750mA",
+        "Length of Mating Pin": "2mm",
+        "Insulation Height": "1mm",
+        "Length of End Connection Pin": "2mm",
+        "Contact Material": "Phosphor Bronze",
+        "Contact Plating": "Gold",
+        "Operating Temperature": "-40℃~+105℃",
+        "Color": "Black",
+        "Name": "={Manufacturer Part}",
+        "Description": "Pin Structure:1x19P Pitch:1mm Row Spacing:- Circluar Pins/Square Pins:Pin Header Mounting Type:Through Hole Number of Rows:1 Number of Pins:19P Current Rating:750mA Length of Mating Pin:2mm Insulation Height:1mm Length of End Connection Pin:2mm Contact Ma"
+      },
+      "description": "Pin Structure:1x19P Pitch:1mm Row Spacing:- Circluar Pins/Square Pins:Pin Header Mounting Type:Through Hole Number of Rows:1 Number of Pins:19P Current Rating:750mA Length of Mating Pin:2mm Insulation Height:1mm Length of End Connection Pin:2mm Contact Ma",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20240731/A0217284BEEAEC3CA8CB5A69DED1DB3B.jpg"
+      ],
+      "source": "cb0e5e966a2f4d20aed1a21879129e9e|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1742216405",
+      "custom_tags": "[\"Connectors\",\"Pin Headers\"]"
+    },
+    "c17c5844b84949a4b8f058bd8a60107c": {
+      "title": "AMS1117-3.3_C6186",
+      "attributes": {
+        "Designator": "U?",
+        "Name": "={Manufacturer Part}",
+        "LCSC Part Name": "输出3.3V 1A",
+        "Supplier Part": "C6186",
+        "Manufacturer": "AMS",
+        "Manufacturer Part": "AMS1117-3.3",
+        "Supplier Footprint": "SOT-223",
+        "JLCPCB Part Class": "",
+        "Datasheet": "https://item.szlcsc.com/datasheet/AMS1117-3.3/6652.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Output Type": "Fixed",
+        "Voltage - Supply": "16V",
+        "Output Voltage": "3.3V",
+        "Output Current": "1A",
+        "Power Supply Rejection Ratio (PSRR)": "72dB@(120Hz)",
+        "Voltage Dropout": "1.1V@(800mA)",
+        "standby current": "5mA",
+        "Noise": "0.003%Vout",
+        "Features": "Over Current Protection；Over Temperature Protection",
+        "Operating Temperature": "-40℃~+125℃",
+        "Output Configuration": "Positive",
+        "Number of Outputs": "1",
+        "Description": "Output Type:Fixed Voltage - Supply:16V Output Voltage:3.3V Output Voltage:3.3V Output Current:1A Power Supply Rejection Ratio (PSRR):72dB@(120Hz) Voltage Dropout:1.1V@(800mA) standby current:5mA Noise:0.003%Vout Features:Over Current Protection；Over Tempe",
+        "Symbol": "d9f90980d4584977ac4a4d7cca8a8904",
+        "Footprint": "0a96952950164984af1575d0e5eee981",
+        "3D Model": "e5f8b32b785646b6abbef6d5ae2fe060",
+        "3D Model Title": "SOT-223-4P_L6.5-W3.5-H1.6-LS7.0-P2.30",
+        "3D Model Transform": "279.89794,255.905,0,180,0,0,-3.9385,-0.0005,0"
+      },
+      "description": "Output Type:Fixed Voltage - Supply:16V Output Voltage:3.3V Output Voltage:3.3V Output Current:1A Power Supply Rejection Ratio (PSRR):72dB@(120Hz) Voltage Dropout:1.1V@(800mA) standby current:5mA Noise:0.003%Vout Features:Over Current Protection；Over Tempe",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20221228/86A005C4AE28CBFAC8169BD196951188.jpg"
+      ],
+      "source": "c9e8f680e30a4d3cbde4cfbe9622845b|0819f05c4eef4c71ace90d822a990e87",
+      "version": 1761391043047,
+      "custom_tags": "[\"Power Management (PMIC)\",\"Voltage Regulators - Linear, Low Drop Out (LDO) Regulators\"]"
+    },
+    "54034ca6175a4a64892176aa85fddfff": {
+      "title": "BAT760-7",
+      "attributes": {
+        "LCSC Part Name": "电压:30V 电流:1A",
+        "Supplier Part": "C124187",
+        "Manufacturer": "DIODES(美台)",
+        "Manufacturer Part": "BAT760-7",
+        "Supplier Footprint": "SOD-323",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/BAT760-7/125462.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "041ff8265ef1438d951c4f198109f993",
+        "Designator": "D?",
+        "Footprint": "02e97b08fcf14c6999a01b6f74187a88",
+        "3D Model": "7459fe65e23146c0a8d836e46a0add72",
+        "3D Model Title": "SOD-323_L1.8-W1.3-LS2.5-RD",
+        "3D Model Transform": "104.3305,51.181,0,0,0,0,0,0,0",
+        "Voltage - Forward(Vf@If)": "550mV@1A",
+        "Voltage - DC Reverse(Vr)": "30V",
+        "Current - Rectified": "1A",
+        "Reverse Leakage Current (Ir)": "50uA@15V",
+        "Non-Repetitive Peak Forward Surge Current": "5.5A",
+        "Name": "={Manufacturer Part}",
+        "Description": "Voltage - Forward(Vf@If):550mV@1A Voltage - DC Reverse(Vr):30V Current - Rectified:1A Reverse Leakage Current (Ir):50uA@15V Non-Repetitive Peak Forward Surge Current:5.5A"
+      },
+      "description": "Voltage - Forward(Vf@If):550mV@1A Voltage - DC Reverse(Vr):30V Current - Rectified:1A Reverse Leakage Current (Ir):50uA@15V Non-Repetitive Peak Forward Surge Current:5.5A",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20251020/BEC667F90193C8F2E7CD3BD7D7980792.jpg"
+      ],
+      "source": "8f4b869974164f1abd5fca01aacf4296|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1661632322",
+      "custom_tags": "[\"Diodes\",\"Schottky Diodes\"]"
+    },
+    "b635b73bcf674fe18af82ee0c7b64c7d": {
+      "title": "CL05A475KP5NRNC",
+      "attributes": {
+        "LCSC Part Name": "4.7uF ±10% 10V",
+        "Supplier Part": "C368809",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL05A475KP5NRNC",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CL05A475KP5NRNC/342854.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "7f3b55903ebb4434aa9bb130cb92de27",
+        "Designator": "C?",
+        "Footprint": "8567d98a27474b1aab1b1da9dbf6162b",
+        "3D Model": "b7d13df3e9464d7a99d0651d1a5b4d57",
+        "3D Model Title": "C0402_L1.0-W0.5-H0.5",
+        "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+        "Value": "4.7uF",
+        "Tolerance": "±10%",
+        "Voltage Rating": "10V",
+        "Temperature Coefficient": "X5R",
+        "Name": "={Value}",
+        "Description": "Capacitance:4.7uF Tolerance:±10% Tolerance:±10% Voltage Rating:10V Temperature Coefficient:X5R"
+      },
+      "description": "Capacitance:4.7uF Tolerance:±10% Tolerance:±10% Voltage Rating:10V Temperature Coefficient:X5R",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230109/A5F0E4AEA2CA2DF03389ACF12914DE87.jpg"
+      ],
+      "source": "8c7ef6d76e814f32b821599bf8833171|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1661804037",
+      "custom_tags": "[\"Capacitors\",\"Multilayer Ceramic Capacitors MLCC - SMD/SMT\"]"
+    },
+    "64c61d0600754dca9094fb9cd2dad3d9": {
+      "title": "CL05B104KO5NNNC",
+      "attributes": {
+        "LCSC Part Name": "100nF ±10% 16V",
+        "Supplier Part": "C1525",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier Footprint": "0402",
+        "JLCPCB Part Class": "Basic Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "4b00a9b57d8e449da323bf8290dfe0b3",
+        "Designator": "C?",
+        "Footprint": "8567d98a27474b1aab1b1da9dbf6162b",
+        "3D Model": "b7d13df3e9464d7a99d0651d1a5b4d57",
+        "3D Model Title": "C0402_L1.0-W0.5-H0.5",
+        "3D Model Transform": "39.37,19.685,0,0,0,0,0,0,0",
+        "Value": "100nF",
+        "Tolerance": "±10%",
+        "Voltage Rating": "16V",
+        "Temperature Coefficient": "X7R",
+        "Name": "={Value}",
+        "Description": "Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:16V Temperature Coefficient:X7R"
+      },
+      "description": "Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:16V Temperature Coefficient:X7R",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230108/B4A1CE86CD148C62E2653F1874E32404.jpg"
+      ],
+      "source": "2eaf9ba597d94b93917d2b625402739a|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1680933602",
+      "custom_tags": "[\"Capacitors\",\"Multilayer Ceramic Capacitors MLCC - SMD/SMT\"]"
+    },
+    "b23800abe8cc4a4db01a4062946f57cb": {
+      "title": "CL21A226MAYNNNE",
+      "attributes": {
+        "LCSC Part Name": "22uF ±20% 25V",
+        "Supplier Part": "C602037",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL21A226MAYNNNE",
+        "Supplier Footprint": "0805",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CL21A226MAYNNNE/631473.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "f884245b67904c2ea70da435fb15f87e",
+        "Designator": "C?",
+        "Footprint": "355c543352f649b2b416a97a5901f83e",
+        "3D Model": "8c88e81f49c6409b980720ec8953afb6",
+        "3D Model Title": "C0805_L2.0-W1.3-H1.3",
+        "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+        "Value": "22uF",
+        "Tolerance": "±20%",
+        "Voltage Rating": "25V",
+        "Temperature Coefficient": "X5R",
+        "Name": "={Value}",
+        "Description": "Capacitance:22uF Tolerance:±20% Tolerance:±20% Voltage Rating:25V Temperature Coefficient:X5R"
+      },
+      "description": "Capacitance:22uF Tolerance:±20% Tolerance:±20% Voltage Rating:25V Temperature Coefficient:X5R",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230104/76F70A0D5B2BE4036574B9CA95C15C85.jpg"
+      ],
+      "source": "5792aa8feb0e489eb404a9c5e97ecc56|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1660163989",
+      "custom_tags": "[\"Capacitors\",\"Multilayer Ceramic Capacitors MLCC - SMD/SMT\"]"
+    },
+    "63b6943a1a8747249d4449d688e3279a": {
+      "title": "CP2102N-A01-GQFN28R_C105167",
+      "attributes": {
+        "LCSC Part Name": "CP2102N-A01-GQFN28R 停产",
+        "Supplier Part": "C105167",
+        "Manufacturer": "SKYWORKS/SILICON LABS(芯科)",
+        "Manufacturer Part": "CP2102N-A01-GQFN28R",
+        "Supplier Footprint": "QFN-28-EP(5x5)",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20171026/C105167_15089839018401058720.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "5af4a1a5293c4939bed718fbb33c6e17",
+        "Designator": "U?",
+        "Footprint": "86e85c1dc6c5470ebd8f38b03a537dcb",
+        "3D Model": "5bc86717285743f3be440a5340f9f4c7",
+        "3D Model Title": "QFN-28_L5.0-W5.0-H0.9-P0.50",
+        "3D Model Transform": "196.85,196.85,0,90,0,0,-0.003,0.003,0",
+        "Applications Function": "Transceiver",
+        "Protocol": "",
+        "Supply Voltage": "3V~3.6V",
+        "Data Rate": "3Mbps",
+        "Name": "={Manufacturer Part}",
+        "Description": "Applications Function:Transceiver Protocol: Supply Voltage:3V~3.6V Supply Voltage:3V~3.6V Data Rate:3Mbps"
+      },
+      "description": "Applications Function:Transceiver Protocol: Supply Voltage:3V~3.6V Supply Voltage:3V~3.6V Data Rate:3Mbps",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230101/107AEDB132CD7DCF47F9963B5B71ACD0.jpg"
+      ],
+      "source": "fb93f424f0db444aa2b07b0539bfd8f4|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1661529884",
+      "custom_tags": "[\"Interface\",\"USB Converters\"]"
+    },
+    "f7ca27f7e6f940aebba37b1ecfb9d119": {
+      "title": "Drawing-Symbol_A4",
+      "attributes": {
+        "@Project Name": "Project Name",
+        "@Page Count": "3",
+        "@Update Date": "2021.11.05",
+        "@Create Date": "2021.11.05",
+        "@Schematic Name": "Schematic Name",
+        "@Page No": "1",
+        "@Page Name": "P1",
+        "Company": "EasyEDA.com",
+        "Reviewed": "",
+        "Version": "V1.0",
+        "Page Size": "A4",
+        "Drawn": "",
+        "Name": "",
+        "@Create Time": "",
+        "@Update Time": "",
+        "Border": "1",
+        "Width": "1170",
+        "Height": "825",
+        "Region Start": "1",
+        "X Region Count": "6",
+        "Y Region Count": "4",
+        "Blade Width": "10",
+        "Color": "",
+        "Title Block Position": "3",
+        "Title Block": "1",
+        "@Board Name": "",
+        "Symbol": "1af73469f0514e30a7a57fdd2471cdab",
+        "Footprint": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "754952feec9e48d6afd574513e1ca00b|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1734001722",
+      "custom_tags": "[\"\",\"\"]"
+    },
+    "78a6df1957c64b528eb13d51ea8cf1ee": {
+      "title": "ESP-WROOM-32D",
+      "attributes": {
+        "LCSC Part Name": "ESP-WROOM-32D",
+        "Supplier Part": "C2894836",
+        "Manufacturer": "",
+        "Manufacturer Part": "ESP-WROOM-32D",
+        "Supplier Footprint": "-",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20210913/C2894836_A0EFE88CBEEC593C332F8E49E804FF04.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "662db1ab585b4951873ff85fa2e373b4",
+        "Designator": "U?",
+        "Footprint": "fcdabac7d9a5406a8534474224a83e62",
+        "3D Model": "e560b2554b334427837b4cac37a77f4b",
+        "3D Model Title": "COMM-SMD_ESP-WROOM-32D",
+        "3D Model Transform": "708.66,1003.935,0,180,0,0,-0.001,159.447,0",
+        "Name": "={Manufacturer Part}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [],
+      "source": "a16741d0156c43289b20bcdf0518ac6e|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1661375899",
+      "custom_tags": "[]"
+    },
+    "8877b7826918441e954f4e3a0153ba86": {
+      "title": "ESP32-WROOM-32E-N4",
+      "attributes": {
+        "LCSC Part Name": "通用型Wi-Fi+BT+BLE MCU模组",
+        "Supplier Part": "C701341",
+        "Manufacturer": "ESPRESSIF(乐鑫)",
+        "Manufacturer Part": "ESP32-WROOM-32E-N4",
+        "Supplier Footprint": "SMD,25.5x18mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/ESP32-WROOM-32E-N4/736349.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "80b33bfddbb04ddb94fa52e11acf6d2f",
+        "Designator": "U?",
+        "Footprint": "51b096942fff410fb4fa04d0016ba612",
+        "3D Model": "32d362831e524a98b752e42c3a8d73a7",
+        "3D Model Title": "WIFI-SMD_L25.5-W18.0-H3.1-ESP32-WROOM-32E",
+        "3D Model Transform": "1003.935,708.66,0,180,0,0,-148.762,0,0",
+        "Name": "={Manufacturer Part}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230104/8D038DAA0ED765D4A1F341ACC332D998.jpg"
+      ],
+      "source": "a6a586b73a604998a188271007b7c0b9|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1664310996",
+      "custom_tags": "[\"IoT/Communication Modules\",\"WiFi Modules\"]"
+    },
+    "28ece9add96e406aa3fe603fbedf8dcc": {
+      "title": "Ground-AGND",
+      "attributes": {
+        "Symbol": "f3a9a3f87be04c46b6e069c1b612a8c3",
+        "Footprint": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "148a9abf1a034fb89df462e63c7e875e|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1649575342",
+      "custom_tags": "[]"
+    },
+    "43a9f05cbf3849c3967cc086dc507162": {
+      "title": "Ground-GND",
+      "attributes": {
+        "Symbol": "c9ab636c8b3f4ec4b9f09d39cee23f83",
+        "Footprint": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "2e4e71fea06848c9a86eef0ed6338204|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1649575370",
+      "custom_tags": "[]"
+    },
+    "9f0c33e798bf47618d4d13ac63a58db1": {
+      "title": "USB-TYPE-C-018",
+      "attributes": {
+        "LCSC Part Name": "Type-C 母 卧贴",
+        "Supplier Part": "C2927038",
+        "Manufacturer": "DEALON(德艺隆)",
+        "Manufacturer Part": "USB-TYPE-C-018",
+        "Supplier Footprint": "SMD",
+        "JLCPCB Part Class": "",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20211217/CCD3D517E355E8E0CC52ABD8D5784AD8.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "b79f99dd0ba04949b2e6b312a5d3019a",
+        "Designator": "USB?",
+        "Footprint": "06043ebef7f748a7bb0f6015cdd7e07a",
+        "3D Model": "d4850b6bcfb24c8f8ccb21298ff9a0df",
+        "3D Model Title": "USB-C_SMD-TYPE-C-31-M-12",
+        "3D Model Transform": "351.9678,311.023,0,180,0,0,0,-45.041,-39.37",
+        "Connector Type": "Type-C",
+        "Standard": "-",
+        "Gender": "Female",
+        "Mounting Style": "Horizontal attachment",
+        "Number of Contacts": "16P",
+        "Number of Ports": "1",
+        "Current Rating - Power (Max)": "3A",
+        "Operating Temperature Range": "-25℃~+85℃",
+        "Name": "={Manufacturer Part}",
+        "Description": "Connector Type:Type-C Standard:- Gender:Female Mounting Style:Horizontal attachment Number of Contacts:16P Number of Ports:1 Current Rating - Power (Max):3A Operating Temperature Range:-25℃~+85℃ Operating Temperature Range:-25℃~+85℃"
+      },
+      "description": "Connector Type:Type-C Standard:- Gender:Female Mounting Style:Horizontal attachment Number of Contacts:16P Number of Ports:1 Current Rating - Power (Max):3A Operating Temperature Range:-25℃~+85℃ Operating Temperature Range:-25℃~+85℃",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230107/0B65F605ED21A7418DBC03DF46D3CB25.jpg"
+      ],
+      "source": "b83be8a5aeaa458fa3cdf1f13d065490|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1665086429",
+      "custom_tags": "[\"Connectors\",\"USB Connectors\"]"
+    },
+    "e566916f99344075b786c502346ed0c7": {
+      "title": "USBCON8-KS002-A",
+      "attributes": {
+        "LCSC Part Name": "USBCON8-KS002-A",
+        "Supplier Part": "C9900021146",
+        "Manufacturer": "",
+        "Manufacturer Part": "USBCON8-KS002-A",
+        "Supplier Footprint": "USB-TH",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "c376350091f1411ea2acd900eda74d85",
+        "Designator": "USB?",
+        "Footprint": "a5b554c205654572ab8fc7b9f0ec38a5",
+        "3D Model": "0a3030e4ad914ba9a72b3fd4fde5e4e5",
+        "3D Model Title": "USB-A-TH_AF-SS-JB17.6",
+        "3D Model Transform": "633.987,692.912,0,0,0,0,0.001,-157.952,-157.48",
+        "Name": "={Manufacturer Part}",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [],
+      "source": "04cf0d5ab40547aaa3e459e17d159a45|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1660171333",
+      "custom_tags": "[]"
+    },
+    "b2094eed5abb4879ace2c82afe9c7a53": {
+      "title": "ZX-PZ1.0-1-17PZZ",
+      "attributes": {
+        "LCSC Part Name": "1x17P 间距:1mm 方针 直插",
+        "Supplier Part": "C37328867",
+        "Manufacturer": "Megastar(兆星)",
+        "Manufacturer Part": "ZX-PZ1.0-1-17PZZ",
+        "Supplier Footprint": "插件,P=1mm",
+        "JLCPCB Part Class": "",
+        "Datasheet": "https://item.szlcsc.com/datasheet/ZX-PZ1.0-1-17PZZ/39053348.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "b645b315ff024334b8598e5f4e70bd03",
+        "Designator": "H?",
+        "Footprint": "c4785058f6714604b8e5044eb68ddf64",
+        "Pin Structure": "1x17P",
+        "Pitch": "1mm",
+        "Row Spacing": "-",
+        "Circluar Pins/Square Pins": "Pin Header",
+        "Mounting Type": "Through Hole",
+        "Number of Rows": "1",
+        "Number of Pins": "17P",
+        "Current Rating": "750mA",
+        "Voltage Rating (Max)": "-",
+        "Length of Mating Pin": "2mm",
+        "Insulation Height": "1mm",
+        "Length of End Connection Pin": "2mm",
+        "Contact Material": "Brass",
+        "Contact Plating": "Gold",
+        "Operating Temperature": "-40℃~+105℃",
+        "Color": "Black",
+        "Name": "={Manufacturer Part}",
+        "3D Model": "d1795a5cbe9f421ab4d828380b22f7b3",
+        "3D Model Title": "HDR-TH_17P-P1.00-V-M_ZX-PZ1.0-1-17PZZ",
+        "3D Model Transform": "669.6837,59.055,0,0,0,0,0,0,-78.74",
+        "Description": "Pin Structure:1x17P Pitch:1mm Row Spacing:- Circluar Pins/Square Pins:Pin Header Mounting Type:Through Hole Number of Rows:1 Number of Pins:17P Current Rating:750mA Voltage Rating (Max):- Length of Mating Pin:2mm Insulation Height:1mm Length of End Connec"
+      },
+      "description": "Pin Structure:1x17P Pitch:1mm Row Spacing:- Circluar Pins/Square Pins:Pin Header Mounting Type:Through Hole Number of Rows:1 Number of Pins:17P Current Rating:750mA Voltage Rating (Max):- Length of Mating Pin:2mm Insulation Height:1mm Length of End Connec",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20240815/C67278EEAD860D8607B553ACC08B0EFC.jpg"
+      ],
+      "source": "6a1966f4cdc0452aa77bbce39c852089|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1757251358",
+      "custom_tags": "[\"Connectors\",\"Pin Headers\"]"
+    },
+    "6c61281b7971409f93632401af593009": {
+      "title": "ZX-PZ1.0-1-19PWZ",
+      "attributes": {
+        "LCSC Part Name": "1x19P 间距:1mm 方针 立贴",
+        "Supplier Part": "C41370732",
+        "Manufacturer": "Megastar(兆星)",
+        "Manufacturer Part": "ZX-PZ1.0-1-19PWZ",
+        "Supplier Footprint": "SMD,P=1mm(交错脚)",
+        "JLCPCB Part Class": "",
+        "Datasheet": "https://item.szlcsc.com/datasheet/ZX-PZ1.0-1-19PWZ/43131035.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "6b91f5015cb044299a17af53477a1514",
+        "Designator": "H?",
+        "Footprint": "a575cb5436ff4b4788c448f15d1d6cb7",
+        "3D Model": "73bb8f9be0dd449885f6031256c98c4e",
+        "3D Model Title": "HDR-SMD_19P-P1.00-V-M-LS4.0_TYPE-A",
+        "3D Model Transform": "748.4237,157.48,0,0,0,0,0,0,0",
+        "Pin Structure": "1x19P",
+        "Pitch": "1mm",
+        "Row Spacing": "-",
+        "Circluar Pins/Square Pins": "Pin Header",
+        "Mounting Type": "Surface Mount,Vertical",
+        "Number of Rows": "1",
+        "Number of Pins": "19P",
+        "Current Rating": "750mA",
+        "Voltage Rating (Max)": "-",
+        "Length of Mating Pin": "2mm",
+        "Insulation Height": "1mm",
+        "Length of End Connection Pin": "-",
+        "Contact Material": "Brass",
+        "Contact Plating": "Gold",
+        "Operating Temperature": "-40℃~+105℃",
+        "Color": "Black",
+        "Name": "={Manufacturer Part}",
+        "Description": "Pin Structure:1x19P Pitch:1mm Row Spacing:- Circluar Pins/Square Pins:Pin Header Mounting Type:Surface Mount,Vertical Number of Rows:1 Number of Pins:19P Current Rating:750mA Voltage Rating (Max):- Length of Mating Pin:2mm Insulation Height:1mm Length of"
+      },
+      "description": "Pin Structure:1x19P Pitch:1mm Row Spacing:- Circluar Pins/Square Pins:Pin Header Mounting Type:Surface Mount,Vertical Number of Rows:1 Number of Pins:19P Current Rating:750mA Voltage Rating (Max):- Length of Mating Pin:2mm Insulation Height:1mm Length of",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20240910/D6AD1BC1D6C9B2D7DA21727B528A423E.jpg"
+      ],
+      "source": "4ef2aa00e2444cc19918408bdf71dc4a|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1731210004",
+      "custom_tags": "[\"Connectors\",\"Pin Headers\"]"
+    },
+    "afeb356d22b641929e325e505bb07f5f": {
+      "title": "KT-0603W",
+      "attributes": {
+        "LCSC Part Name": "0603 白灯 高亮",
+        "Supplier Part": "C2290",
+        "Manufacturer": "KENTO",
+        "Manufacturer Part": "KT-0603W",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Basic Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/KT-0603W/2663.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "4c10c66905744e8e9e3f32219758872a",
+        "Designator": "LED?",
+        "Footprint": "fdc1875e4dec44218b63199701a2ad52",
+        "3D Model": "43680c9313bf4b8d98cef69caeab4119",
+        "3D Model Title": "LED0603-R-RD_WHITE",
+        "3D Model Transform": "63.7794,31.496,0,0,0,0,0,0,0",
+        "Illumination Color": "White",
+        "Voltage - Forward(Vf)": "2.6V~3.1V",
+        "Power(Watts)": "100mW",
+        "Forward Current": "5mA",
+        "Luminous Intensity": "360mcd",
+        "Viewing Angle": "120°",
+        "Name": "={Manufacturer Part}",
+        "Description": "Illumination Color:White Voltage - Forward(Vf):2.6V~3.1V Voltage - Forward(Vf):2.6V~3.1V Power(Watts):100mW Forward Current:5mA Luminous Intensity:360mcd Luminous Intensity:360mcd Viewing Angle:120°"
+      },
+      "description": "Illumination Color:White Voltage - Forward(Vf):2.6V~3.1V Voltage - Forward(Vf):2.6V~3.1V Power(Watts):100mW Forward Current:5mA Luminous Intensity:360mcd Luminous Intensity:360mcd Viewing Angle:120°",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230108/586D5EB33B02DD3925DE006F5B1081BA.jpg"
+      ],
+      "source": "dc801d7a8953425fb466eee691d69d37|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1660166669",
+      "custom_tags": "[\"Optoelectronics\",\"LED Indication - Discrete\"]"
+    },
+    "7026e31b4525449bbf6d4b7f8e1b7c8a": {
+      "title": "LESD5D5.0CT1G",
+      "attributes": {
+        "LCSC Part Name": "双向ESD 5V截止 峰值脉冲电流：9.4A@8/20us",
+        "Supplier Part": "C383211",
+        "Manufacturer": "LRC(乐山无线电)",
+        "Manufacturer Part": "LESD5D5.0CT1G",
+        "Supplier Footprint": "SOD-523",
+        "JLCPCB Part Class": "",
+        "Datasheet": "https://item.szlcsc.com/datasheet/LESD5D5.0CT1G/356518.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "75768b88abbe4cff8be5d04810b5b9b0",
+        "Designator": "D?",
+        "Footprint": "deb215f66f7b479c858e412e611dff07",
+        "3D Model": "4084e30f0f42442eb5952d3b89d1d381",
+        "3D Model Title": "SOD-523_L1.2-W0.8-LS1.6-BI",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Polarity": "Bidirectional",
+        "Reverse Stand-Off Voltage (Vrwm)": "5V",
+        "Clamping Voltage": "18.6V",
+        "Peak Pulse Current (Ipp)": "9.4A@8/20us",
+        "Peak Pulse Power Dissipation (Ppp)": "150W@8/20us",
+        "Voltage - Breakdown": "7.8V",
+        "Reverse Leakage Current (Ir)": "1uA",
+        "Operating Temperature": "-40℃~+125℃",
+        "level of protection": "IEC 61000-4-4；IEC 61000-4-2",
+        "Type": "ESD",
+        "Junction Capacitance": "15pF",
+        "Name": "={Manufacturer Part}",
+        "Description": "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):5V Clamping Voltage:18.6V Peak Pulse Current (Ipp):9.4A@8/20us Peak Pulse Power Dissipation (Ppp):150W@8/20us Voltage - Breakdown:7.8V Reverse Leakage Current (Ir):1uA Operating Temperature:-40℃~+125"
+      },
+      "description": "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):5V Clamping Voltage:18.6V Peak Pulse Current (Ipp):9.4A@8/20us Peak Pulse Power Dissipation (Ppp):150W@8/20us Voltage - Breakdown:7.8V Reverse Leakage Current (Ir):1uA Operating Temperature:-40℃~+125",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230109/14285B25536F2EB978FBAD2C9CDFE191.jpg"
+      ],
+      "source": "9c1983d941594df3b9060e3be2ee42e8|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1664568344",
+      "custom_tags": "[\"Circuit Protection\",\"ESD and Surge Protection (TVS/ESD)\"]"
+    },
+    "4eb3cdf3b4914d2889bc15a8c838f44b": {
+      "title": "Power-5V",
+      "attributes": {
+        "Global Net Name": "+5V",
+        "Name": "",
+        "Symbol": "1529cd95a2894f0e97b8895463c6153e",
+        "3D Model": "",
+        "3D Model Title": "",
+        "3D Model Transform": "",
+        "Footprint": "",
+        "Description": "Power-5V"
+      },
+      "description": "Power-5V",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "b07959542b3b48a1a4118cf5708700b6|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1723254128",
+      "custom_tags": "[]"
+    },
+    "9786a77cb6aa4568827ffa55d27afb90": {
+      "title": "PTS645SH50SMTR92LFS",
+      "attributes": {
+        "LCSC Part Name": "6*6*5mm 立贴 轻触开关",
+        "Supplier Part": "C221869",
+        "Manufacturer": "C&K",
+        "Manufacturer Part": "PTS645SH50SMTR92LFS",
+        "Supplier Footprint": "SMD-4P,6x6mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/PTS645SH50SMTR92LFS/222299.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "97215aa5b7b54454b8a5fd4addbeda3c",
+        "Designator": "SW?",
+        "Footprint": "0e8bbb32ccef4af0a45736b96fdf30cf",
+        "3D Model": "6ea74a97f6274f24bd49b36d54f1829d",
+        "3D Model Title": "KEY-SMD_4P-L6.0-W6.0-H5.0-LS10.0-P4.50",
+        "3D Model Transform": "354.33,236.22,0,0,0,0,0,0,0",
+        "Circuit": "SPST",
+        "Actuator Style": "Round Button",
+        "Operating Force": "2N",
+        "Mounting Type": "Surface Mount,Vertical",
+        "Length": "6mm",
+        "Width": "6mm",
+        "Switch Height": "5mm",
+        "Contact Current": "50mA",
+        "Voltage Rating": "12V",
+        "With Lamp": "-",
+        "Termination Style": "Gull Wing",
+        "Life": "-",
+        "Operating Temperature": "-40℃~+85℃",
+        "Name": "={Manufacturer Part}",
+        "Description": "Circuit:SPST Actuator Style:Round Button Operating Force:2N Mounting Type:Surface Mount,Vertical Length:6mm Width:6mm Switch Height:5mm Contact Current:50mA Voltage Rating:12V With Lamp:- Termination Style:Gull Wing Life:- Operating Temperature:-40℃~+85℃"
+      },
+      "description": "Circuit:SPST Actuator Style:Round Button Operating Force:2N Mounting Type:Surface Mount,Vertical Length:6mm Width:6mm Switch Height:5mm Contact Current:50mA Voltage Rating:12V With Lamp:- Termination Style:Gull Wing Life:- Operating Temperature:-40℃~+85℃",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230108/3BB03F918D12E7889B7419D3EA55E4B5.jpg"
+      ],
+      "source": "497fdb2f206a4b3eb6bf04bc48bfb3b5|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1660162629",
+      "custom_tags": "[\"Switches\",\"Tactile Switches\"]"
+    },
+    "0522a3e8538a4b4abc921920b53174f3": {
+      "title": "PZ254V-11-03P",
+      "attributes": {
+        "LCSC Part Name": "1x3P 间距:2.54mm 方针 直插",
+        "Supplier Part": "C2937625",
+        "Manufacturer": "XFCN(兴飞)",
+        "Manufacturer Part": "PZ254V-11-03P",
+        "Supplier Footprint": "插件,P=2.54mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/PZ254V-11-03P/3293280.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "d0b49196a9e34e97ba7742735bbc5b90",
+        "Designator": "H?",
+        "Footprint": "414d2a591814432ba05586ebff87a250",
+        "3D Model": "af4b4ddffc754c809db3fbd10e5ce24c",
+        "3D Model Title": "HDR-TH_3P-P2.54-M-LI-1X3P",
+        "3D Model Transform": "299.9994,100,0,0,0,0,0,0,-118.11",
+        "Pin Structure": "1x3P",
+        "Pitch": "2.54mm",
+        "Row Spacing": "-",
+        "Circluar Pins/Square Pins": "Pin Header",
+        "Mounting Type": "Through Hole",
+        "Number of Rows": "1",
+        "Number of Pins": "3P",
+        "Current Rating": "3A",
+        "Voltage Rating (Max)": "250V",
+        "Length of Mating Pin": "6mm",
+        "Insulation Height": "2.5mm",
+        "Length of End Connection Pin": "3mm",
+        "Operating Temperature": "-40℃~+105℃",
+        "Color": "Black",
+        "Name": "={Manufacturer Part}",
+        "Description": "Pin Structure:1x3P Pitch:2.54mm Row Spacing:- Circluar Pins/Square Pins:Pin Header Mounting Type:Through Hole Number of Rows:1 Number of Pins:3P Current Rating:3A Voltage Rating (Max):250V Length of Mating Pin:6mm Insulation Height:2.5mm Length of End Con"
+      },
+      "description": "Pin Structure:1x3P Pitch:2.54mm Row Spacing:- Circluar Pins/Square Pins:Pin Header Mounting Type:Through Hole Number of Rows:1 Number of Pins:3P Current Rating:3A Voltage Rating (Max):250V Length of Mating Pin:6mm Insulation Height:2.5mm Length of End Con",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20251009/3294C4ED5E5719DA2CA1CBBE178BF7F9.jpg"
+      ],
+      "source": "3c2517dd0d3741b3a6071ea8b3f9b7e9|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1660169950",
+      "custom_tags": "[\"Connectors\",\"Pin Headers\"]"
+    },
+    "7636d414423b4ef8a2207e514b667f75": {
+      "title": "RC0603FR-0710KL",
+      "attributes": {
+        "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+        "Supplier Part": "C98220",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "RC0603FR-0710KL",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20180927/C295883_E8D83085EA81BD7DE0B2B681138C15EE.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "bb53cdcaa3dd487eabd54fae7fbe0703",
+        "Designator": "R?",
+        "Footprint": "b305ae591cb244fda6c2f16b6b51d366",
+        "3D Model": "112863783b5b41f1b5254f87eedc7932",
+        "3D Model Title": "R0603",
+        "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+        "Type": "Thick Film Resistors",
+        "Value": "10kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "",
+        "Overload Voltage (Max)": "",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature Range": "-55℃~+155℃",
+        "Name": "={Value}",
+        "Description": "Type:Thick Film Resistors Resistance: Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature Range:-55℃~+155℃ Operating Temperature Range:-55℃~+155℃"
+      },
+      "description": "Type:Thick Film Resistors Resistance: Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature Range:-55℃~+155℃ Operating Temperature Range:-55℃~+155℃",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20221231/D171F83886DDF64A77E4240EE85CAFD2.jpg"
+      ],
+      "source": "fa459f1466df4014badd43e0b80fd058|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1664568335",
+      "custom_tags": "[\"Resistors\",\"Chip Resistor - Surface Mount\"]"
+    },
+    "a13e43654e1a4dca83d64d5c5d895b20": {
+      "title": "Short-Symbol",
+      "attributes": {
+        "Symbol": "beef1505234b40d1885146aa0b44f903",
+        "Footprint": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "2638d1cf62784ae09402c03377e083d2|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1649576582",
+      "custom_tags": "[]"
+    },
+    "86e0c5247f6d487e89197e53202fe4ad": {
+      "title": "SS8050-G(RANGE:120-200)",
+      "attributes": {
+        "LCSC Part Name": "L档(120-200) NPN 电流:1.5A 电压:25V",
+        "Supplier Part": "C164886",
+        "Manufacturer": "CJ(江苏长电/长晶)",
+        "Manufacturer Part": "SS8050-G(RANGE:120-200)",
+        "Supplier Footprint": "SOT-23",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/SS8050-G(RANGE%253A120-200)/176268.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "c16dd90348354309a2269a300e07d07d",
+        "Designator": "Q?",
+        "Footprint": "34947a14c75a49e5b6b21de0d6c74591",
+        "3D Model": "62a57c6760504a01965db6419a6d07df",
+        "3D Model Title": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+        "3D Model Transform": "98.425,114.173,0,180,0,0,0.0005,-0.0005,0",
+        "type": "NPN",
+        "Current - Collector(Ic)": "1.5A",
+        "Collector - Emitter Voltage VCEO": "25V",
+        "Pd - Power Dissipation": "300mW",
+        "DC Current Gain": "120@100mA,1V",
+        "Transition frequency(fT)": "100MHz",
+        "Current - Collector Cutoff": "100nA",
+        "Vce Saturation(VCE(sat))": "500mV@800mA,80mA",
+        "Operating Temperature": "-55℃~+150℃",
+        "Emitter-Base Voltage(Vebo)": "5V",
+        "Number": "1 NPN",
+        "Name": "={Manufacturer Part}",
+        "Description": "type:NPN Current - Collector(Ic):1.5A Collector - Emitter Voltage VCEO:25V Pd - Power Dissipation:300mW DC Current Gain:120@100mA,1V DC Current Gain:120@100mA,1V Transition frequency(fT):100MHz Current - Collector Cutoff:100nA Vce Saturation(VCE(sat)):500"
+      },
+      "description": "type:NPN Current - Collector(Ic):1.5A Collector - Emitter Voltage VCEO:25V Pd - Power Dissipation:300mW DC Current Gain:120@100mA,1V DC Current Gain:120@100mA,1V Transition frequency(fT):100MHz Current - Collector Cutoff:100nA Vce Saturation(VCE(sat)):500",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20251009/D583260B9DFDD1CA457285D8D6B9B38C.jpg"
+      ],
+      "source": "02ab1e00954a4996aaa95e55d2626282|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1699256403",
+      "custom_tags": "[\"Transistors/Thyristors\",\"Bipolar (BJT)\"]"
+    },
+    "5544df80d27c4c23b3beb05e609515c2": {
+      "title": "TS-1002S-04526C",
+      "attributes": {
+        "LCSC Part Name": "6*6*4.5mm 立贴 轻触开关",
+        "Supplier Part": "C455109",
+        "Manufacturer": "XUNPU(讯普)",
+        "Manufacturer Part": "TS-1002S-04526C",
+        "Supplier Footprint": "SMD-4P,6x6mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/TS-1002S-04526C/457514.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "17fed7db456c40a996b9857b395ee999",
+        "Designator": "SW?",
+        "Footprint": "95e3613e443147f28d537d895b6503ae",
+        "3D Model": "75ca030027ea472b882fba4dbb437054",
+        "3D Model Title": "SW-SMD_4P-L6.0-W6.0-P4.50-LS11.0",
+        "3D Model Transform": "330.708,251.968,0,0,0,0,0,-0.005,0",
+        "Circuit": "SPST",
+        "Actuator Style": "Round Button",
+        "Mounting Type": "Surface Mount,Vertical",
+        "Length": "6mm",
+        "Width": "6mm",
+        "Switch Height": "4.5mm",
+        "Contact Current": "50mA",
+        "Voltage Rating": "12V",
+        "With Lamp": "-",
+        "Life": "-",
+        "Name": "={Manufacturer Part}",
+        "Description": "Circuit:SPST Actuator Style:Round Button Mounting Type:Surface Mount,Vertical Length:6mm Width:6mm Switch Height:4.5mm Contact Current:50mA Voltage Rating:12V With Lamp:- Life:-"
+      },
+      "description": "Circuit:SPST Actuator Style:Round Button Mounting Type:Surface Mount,Vertical Length:6mm Width:6mm Switch Height:4.5mm Contact Current:50mA Voltage Rating:12V With Lamp:- Life:-",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230108/83BF417C558FF8D643B5BE203C608D33.jpg"
+      ],
+      "source": "ea468b89adb7427f830196b1a6b367f8|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1664397286",
+      "custom_tags": "[\"Switches\",\"Tactile Switches\"]"
+    },
+    "9ee8386958b24b82a1edbc86a6ceabee": {
+      "title": "TYPE-C-31-M-12",
+      "attributes": {
+        "LCSC Part Name": "Type-C 母",
+        "Supplier Part": "C165948",
+        "Manufacturer": "韩国韩荣",
+        "Manufacturer Part": "TYPE-C-31-M-12",
+        "Supplier Footprint": "SMD",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/TYPE-C-31-M-12/177331.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "27ab57fbe71b4df892b9e171cf8b1660",
+        "Designator": "USBC?",
+        "Footprint": "4731fecfbfff4cff887dc556102e1419",
+        "3D Model": "8421221a464047838322348b3a9debc3",
+        "3D Model Title": "USB-C_SMD-TYPE-C-31-M-12_1",
+        "3D Model Transform": "351.9678,311.023,0,180,0,0,0,-43.307,-33.465",
+        "Connector Type": "Type-C",
+        "Protocol Standard": "-",
+        "Gender": "Female",
+        "Mounting Type": "-",
+        "Number of Contacts": "16P",
+        "Number of Ports": "1",
+        "Current Rating-Power": "5A",
+        "Operating Temperature": "-",
+        "Name": "={Manufacturer Part}",
+        "Description": "Connector Type:Type-C Protocol Standard:- Gender:Female Mounting Type:- Number of Contacts:16P Number of Ports:1 Current Rating-Power:5A Operating Temperature:- Operating Temperature:-"
+      },
+      "description": "Connector Type:Type-C Protocol Standard:- Gender:Female Mounting Type:- Number of Contacts:16P Number of Ports:1 Current Rating-Power:5A Operating Temperature:- Operating Temperature:-",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230219/3E861F43795E38979FD2C74B28EE327C.jpg"
+      ],
+      "source": "730e76758f9742ca9ca85c73f4ec0ecd|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1757127603",
+      "custom_tags": "[\"Connectors\",\"USB Connectors\"]"
+    },
+    "10bc8f3a5e5c4849841f0aceb4419b99": {
+      "title": "Power-VCC",
+      "attributes": {
+        "Global Net Name": "VCC",
+        "Name": "",
+        "Symbol": "5f3bee7104bc493d904cac184f0e78f1",
+        "3D Model": "",
+        "3D Model Title": "",
+        "3D Model Transform": "",
+        "Footprint": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "7737efc32ff44ecb8cf68152f3fbd014|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1723254107",
+      "custom_tags": "[]"
+    },
+    "749552672f314b87b1b34c3e7a71ffb8": {
+      "title": "X6511WV-17H-C60D30",
+      "attributes": {
+        "LCSC Part Name": "1x17P 间距:2.54mm 方针",
+        "Supplier Part": "C725949",
+        "Manufacturer": "XKB Connection(中国星坤)",
+        "Manufacturer Part": "X6511WV-17H-C60D30",
+        "Supplier Footprint": "插件,P=2.54mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/X6511WV-17H-C60D30/772398.html",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "6dc25b6e1b6941c083c9b759e16b8288",
+        "Designator": "H?",
+        "Footprint": "61ad4fa5bec7483e91e2da3b9fd4f7d1",
+        "3D Model": "10f150a0108e4fd09c520c8260571736",
+        "3D Model Title": "HDR-TH_17P-P2.54-M-LI-1X17P",
+        "3D Model Transform": "1699.9966,98.425,0,0,0,0,0,0,-118.11",
+        "Pin Structure": "1x17P",
+        "Pitch": "2.54mm",
+        "Row Spacing": "2.54mm",
+        "Circluar Pins/Square Pins": "Pin Header",
+        "Number of Rows": "1",
+        "Number of Pins": "17P",
+        "Current Rating": "3A",
+        "Voltage Rating (Max)": "250V",
+        "Length of Mating Pin": "-",
+        "Insulation Height": "2.5mm",
+        "Length of End Connection Pin": "-",
+        "Contact Material": "Brass",
+        "Contact Plating": "Gold",
+        "Operating Temperature": "-40℃~+105℃",
+        "Color": "Black",
+        "Name": "={Manufacturer Part}",
+        "Description": "Pin Structure:1x17P Pitch:2.54mm Row Spacing:2.54mm Circluar Pins/Square Pins:Pin Header Number of Rows:1 Number of Pins:17P Current Rating:3A Voltage Rating (Max):250V Length of Mating Pin:- Insulation Height:2.5mm Length of End Connection Pin:- Contact"
+      },
+      "description": "Pin Structure:1x17P Pitch:2.54mm Row Spacing:2.54mm Circluar Pins/Square Pins:Pin Header Number of Rows:1 Number of Pins:17P Current Rating:3A Voltage Rating (Max):250V Length of Mating Pin:- Insulation Height:2.5mm Length of End Connection Pin:- Contact",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20251013/42DDA69F6375FB1A8BB87AC8F7408133.jpg"
+      ],
+      "source": "74dba24e0eb24c5cb791f153b39c161b|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1663054867",
+      "custom_tags": "[\"Connectors\",\"Pin Headers\"]"
+    }
+  },
+  "boards": {
+    "Board1": {
+      "schematic": "5938da5e9bf04bf08bdd04f383316bf7",
+      "pcb": "6d6026df733942e88976638a8f0d7849"
+    }
+  },
+  "config": {
+    "title": "esp32",
+    "cbbProject": false,
+    "defaultSheet": "f7ca27f7e6f940aebba37b1ecfb9d119",
+    "editorVersion": "2.2.43.4"
+  }
+}
